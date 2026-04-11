@@ -1,0 +1,433 @@
+body {
+    background-image: url(space.png);
+        background-position: center;    
+        margin: 0;    
+background-size: 118rem;
+
+}
+
+nav {
+    font-size: 1.3rem;
+    margin-left: 40px;
+    position: relative;
+}
+
+a {
+  text-decoration: none; 
+}
+
+a:link {
+  color: rgb(44, 1, 1);
+}
+
+a:visited {
+  color: #a01010; 
+}
+
+a:hover {
+  color: #fc5959; 
+}
+
+a:active {
+  color: #a30c20; 
+}
+a {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.redstar {
+    margin-left: 78rem;
+    position: relative;
+    display: inline-block;
+    margin-top: 20rem;
+      top: -270px;
+    left: -600px;
+}
+
+.redstar {
+    
+    display: inline-block;
+}
+
+.redstar img {
+    width: 80px;
+}
+
+
+.tooltip {
+    position: absolute;
+    bottom: 110%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: black;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.redstar:hover .tooltip {
+    opacity: 1;
+}
+
+.redstar img:hover {
+    filter: drop-shadow(0 0 8px red);
+}
+
+
+
+.redstar {
+    margin-left: 78rem;
+    
+    display: inline-block;
+    margin-top: 10rem;
+    
+}
+
+.yellowstar {
+    margin-left: 10rem;
+    
+    display: inline-block;
+    margin-top: 10rem;
+    margin-top: 20rem;
+}
+
+
+
+.yellowstar {
+    position: relative;
+    display: inline-block;
+}
+
+.yellowstar img {
+    width: 80px;
+}
+
+
+.tooltip1 {
+    position: absolute;
+    bottom: 120%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.yellowstar:hover .tooltip1 {
+    opacity: 1;
+}
+
+.yellowstar img:hover {
+    filter: drop-shadow(0 0 8px rgb(189, 171, 10));
+}
+
+.yellowstar {
+    position: relative;
+    display: inline-block;
+}
+
+.yellowstar img {
+    width: 65px;
+}
+
+
+
+.darkredstar {
+    margin-left: 10rem;
+    
+    display: inline-block;
+    margin-top: 15rem;
+    margin-top: 20rem;
+    right: 87rem;
+    top: 14rem;
+}
+
+
+
+.darkredstar {
+    position: relative;
+    display: inline-block;
+}
+
+.darkredstar img {
+    width: 80px;
+}
+
+
+.tooltip2 {
+    position: absolute;
+    bottom: 120%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.darkredstar:hover .tooltip2 {
+    opacity: 1;
+}
+
+.darkredstar img:hover {
+    filter: drop-shadow(0 0 8px rgb(201, 7, 7));
+}
+
+.darkredstar {
+    position: relative;
+    display: inline-block;
+}
+
+.darkredstar img {
+    width: 45px;
+}
+
+-
+
+.bluestar {
+    margin-left: 10rem;
+    
+    display: inline-block;
+    margin-top: 10rem;
+    margin-top: 20rem;
+    right: 80rem;
+    
+}
+
+
+
+.bluestar {
+    position: relative;
+    display: inline-block;
+    top: 5rem;
+    right: 38rem;
+    
+}
+
+.bluestar img {
+    width: 80px;
+}
+
+
+.tooltip3 {
+    position: absolute;
+    bottom: 120%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.bluestar:hover .tooltip3 {
+    opacity: 1;
+}
+
+.bluestar img:hover {
+    filter: drop-shadow(0 0 8px rgb(255, 255, 255));
+}
+
+.bluestar {
+    position: relative;
+    display: inline-block;
+}
+
+.bluestar img {
+    width: 98px;
+}
+
+.yellowstar2 {
+    margin-left: 10rem;
+    
+    display: inline-block;
+    margin-top: 10rem;
+    margin-top: 20rem;
+    left: 40rem;
+}
+
+
+
+.yellowstar2 {
+    position: relative;
+    display: inline-block;
+}
+
+.yellowstar2 img {
+    width: 80px;
+}
+
+
+.tooltip4 {
+    position: absolute;
+    bottom: 120%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.yellowstar2:hover .tooltip4 {
+    opacity: 1;
+}
+
+.yellowstar2 img:hover {
+    filter: drop-shadow(0 0 8px rgb(233, 217, 73));
+}
+
+.yellowstar2 {
+    position: relative;
+    display: inline-block;
+}
+
+.yellowstar2 img {
+    width: 70px;
+}
+
+.redstar2 {
+    margin-left: 78rem;
+    position: relative;
+    display: inline-block;
+    margin-top: 20rem;
+      top: -270px;
+    left: -600px;
+}
+
+.redstar2 {
+    
+    display: inline-block;
+}
+
+.redstar2 img {
+    width: 67px;
+}
+
+
+.tooltip5 {
+    position: absolute;
+    bottom: 110%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: black;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.redstar2:hover .tooltip5 {
+    opacity: 1;
+}
+
+.redstar2 img:hover {
+    filter: drop-shadow(0 0 8px rgb(102, 33, 33));
+}
+
+
+
+.redstar2 {
+    margin-left: 78rem;
+    
+    display: inline-block;
+    margin-top: 10rem;
+    
+}
+
+--
+
+.sun {
+    margin-left: 10rem;
+    
+    display: inline-block;
+    margin-top: 10rem;
+    margin-top: 20rem;
+    left: 40rem;
+    top: -20rem
+}
+
+
+
+.sun {
+    position: relative;
+    display: inline-block;
+    top: -35rem;
+    right: 37rem;
+    
+}
+
+.sun img {
+    width: 97px;
+}
+
+
+.tooltip6 {
+    position: absolute;
+    bottom: 120%;      /* puts it above the star */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.sun:hover .tooltip6 {
+    opacity: 1;
+}
+
+.sun img:hover {
+    filter: drop-shadow(0 0 8px rgb(218, 128, 10));
+}
+
+.sun {
+    position: relative;
+    display: inline-block;
+}
+
+.sun img {
+    width: 70px;
+}

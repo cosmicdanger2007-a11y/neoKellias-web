@@ -1,0 +1,134 @@
+*,
+*::before,
+*after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+background-image: url(stellarstar1.png);
+background-size: 120rem;     
+}
+
+
+nav {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 230px;
+    font-size: 18px;
+    border: 2px solid;
+    background-color: transparent;
+    backdrop-filter: blur(13px);
+    border-style: none;
+    left: 9.5rem;
+    top: 0;
+
+    
+}
+
+a {
+  text-decoration: none; 
+}
+
+a:link {
+  color: rgb(113, 117, 121);
+}
+
+a:visited {
+  color: #6c6a6d; 
+}
+
+a:hover {
+  color: #333233; 
+}
+
+a:active {
+  color: #3c3d3d; 
+}
+a {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+a {
+    position: relative;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(107, 9, 146);
+    font-size: 18px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    padding: 0 20px;          
+}
+
+a:after{
+    content: "";
+    position: absolute;
+    background-color: rgb(97, 96, 96);
+    height: 3px;
+    width: 0px;
+    left: 0;
+    bottom: -10px;
+    transition: 0.6s;
+    
+}
+
+a:hover {
+    color: rgb(58, 57, 57);
+}
+
+a:hover::after{
+     width: 100%;
+}
+
+
+
+.image {
+    width: 120px;
+    height: auto;
+}
+
+
+.image img {
+    width: 150px;
+    height: auto;
+}
+
+header {
+    margin-top: 12.4rem;
+    margin-left: 4rem;
+    color: rgb(255, 255, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: uppercase;
+    font-size: 4rem;
+    animation: fade-down 1s;
+}
+
+aside {
+    margin-left: 9rem;
+    margin-top: -50px;
+    animation: fade-down 1.3s;
+}
+
+footer {
+    color: rgb(255, 255, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 407px;
+    animation: fade-down 2.5s;
+
+}
+
+@keyframes fade-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px); scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+

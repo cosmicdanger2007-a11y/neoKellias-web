@@ -1,0 +1,504 @@
+*,
+*::before,
+*after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to right, #450847 0%, #000000 100%);
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 230px;
+    font-size: 18px;
+    border: 2px solid;
+    background-color: transparent;
+    backdrop-filter: blur(13px);
+    border-style: none;
+    top: 0;
+    position: sticky;
+    
+}
+
+a {
+  text-decoration: none; 
+}
+
+a:link {
+  color: rgb(134, 7, 66);
+}
+
+a:visited {
+  color: #5c076d; 
+}
+
+a:hover {
+  color: #3103da; 
+}
+
+a:active {
+  color: #0313a3; 
+}
+a {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+a {
+    position: relative;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(107, 9, 146);
+    font-size: 18px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    padding: 0 20px;          
+}
+
+a:after{
+    content: "";
+    position: absolute;
+    background-color: rgb(95, 5, 5);
+    height: 3px;
+    width: 0;
+    left: 0;
+    bottom: -10px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: rgb(133, 10, 10);
+}
+
+a:hover::after{
+     width: 100%;
+}
+
+
+
+.image {
+    width: 120px;
+    height: auto;
+}
+
+
+.image img {
+    width: 150px;
+    height: auto;
+}
+
+
+aside {
+margin-top: 100px;
+    margin-left: 60px;
+    font-size: 40px;
+    color: transparent;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    -webkit-text-stroke: 3px rgb(140, 16, 156);
+    justify-content: center;
+    animation: fade-down 1s;
+    margin-top: 580px;
+    
+ }
+
+article {
+display: flex;
+gap: 110px;
+margin-left: 20px;
+}
+
+.h1 {
+ border: 2px solid;
+ width: 200px;
+ text-align: center;
+ background-image: url(stars2.jpg);
+ border-color: #7d1b91;
+ animation: fade-down 1s;
+}
+
+.h2{
+ border: 2px solid;
+ width: 200px;
+ text-align: center;
+ background-image: url(stars3.jpg);
+ border-color: #0a1869;
+ animation: fade-down 1.5s;
+}
+
+.h3{
+ border: 2px solid;
+ width: 200px;
+ text-align: center;
+ background-image: url(cosmic-river-space-background_23-2151955884.avif);
+ border-color: #580469;
+ animation: fade-down 2s;
+}
+
+.h1,
+.h2,
+.h3 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  border-radius: 50px;
+  color: rgb(255, 255, 255);
+  border-style: inset;
+  border-image: ;
+  text-transform: uppercase;
+  width: 270px;
+  
+}
+
+.h1,
+.h2,
+.h3 {
+    transition: box-shadow 0.3s ease;
+}
+
+.h1:hover {
+    
+    box-shadow: 0 0 0 2px #6b058a;
+}
+
+.h2:hover {
+    box-shadow: 0 0 0 2px #0816e0;
+}
+
+.h3:hover {
+    box-shadow: 0 0 0 2px #130430;
+}
+
+.box1 {
+  margin-top: 50px;
+  border: 2px solid;
+  height: 100px;
+  background-color: rgb(0, 0, 0);
+}
+
+.box2 {
+border: 2px solid;
+  height: 850px;
+  background-image: url(spaceeee.jpg); 
+  color: rgb(255, 255, 255);
+  border-color: black;
+}
+
+.about {
+  display: flex;
+  justify-content: center;
+  color: rgb(121, 119, 119);
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-transform: uppercase;
+  margin-right: 550px;
+}
+
+.star {
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  gap: 180px;
+  margin-top: 100px;
+}
+
+.about1{
+border: 4px solid;
+height: 500px;
+width: 300px;
+align-items: center;
+text-align: center;
+border-radius: 30px;
+border-style: inset;
+border-color: #b10e4c;
+margin-top: 50px;
+font-size: 18px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.about0 {
+margin-top: 310px;
+border: 2px solid;
+height: 300px;
+width: 300px;
+border-style: none;
+
+background-image: url("stars1111.png");
+background-position: center;       
+background-size: cover;            
+animation: autoRotateAnimation;
+animation-timeline: view();
+border: 1px solid;
+}
+
+.about2{
+border: 2px solid;
+height: 300px;
+width: 300px;
+align-items: center;
+text-align: center;
+background-image: url("planet.png");
+background-position: center;       
+background-size: cover;            
+animation: autoRotateAnimation;
+animation-timeline: view();
+border: 1px solid;
+}
+
+.starlance{
+  margin: 0;
+  border: 2px solid;
+  margin-top: 193px;
+  height: 500px;
+  background-image: url(Screenshot\ 2026-03-25\ 042311.png);     
+  background-position: center;       
+background-size: center;   
+border-color: rgb(0, 0, 0);
+
+
+  animation: zoomScroll linear forwards;
+  animation-timeline: scroll();
+  animation-range: 0% 100%;
+}
+
+.text {
+margin-left: 80rem;
+margin-top: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    -webkit-text-stroke: 3px rgb(148, 19, 19);
+    color: transparent;
+    font-size: 26px;
+    text-align: center;
+    animation: autoShowAnimation;
+    animation-timeline: view();
+       backdrop-filter: blur(13px);
+    border-radius: 30px;
+    border: 1px solid;
+    border-color: #b10e29;
+    border-style: inset;
+}
+
+.text2{
+  border: 1px solid;
+  margin-right: 80rem;
+margin-top: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    -webkit-text-stroke: 3px rgb(255, 255, 255);
+    color: transparent;
+    font-size: 22px;
+    text-align: center;
+       backdrop-filter: blur(13px);
+    border-radius: 30px;
+    animation: autoShowAnimation;
+    animation-timeline: view();
+    border-color: black;
+}
+
+@keyframes zoomScroll {
+  from {
+    background-size: 100%;
+  }
+  to {
+    background-size: 150%;
+  }
+}
+
+.buttom {
+  border: 0.1px solid;
+  border-color: rgb(0, 0, 0);
+  height: 500px;
+  background-image: url(starsystem.png);
+    background-position: bottom;        
+background-size: 118rem;
+
+
+  animation: zoomOutScroll linear forwards;
+  animation-timeline: scroll();
+  animation-range: 0% 100%;
+}
+
+@keyframes zoomOutScroll {
+  from {
+    background-size: 200%;
+  }
+  to {
+    background-size: 100%; /* zoom OUT */
+  }
+}
+
+.neofooter {
+  border: 1px solid;
+  height: 500px;
+  background-image: url(Colony1.png);
+      background-position: center;        
+background-size: 118rem;
+border-color: #000000;
+
+}
+
+.text3 {
+  border: 1px solid;
+  width: 40rem;
+
+  margin-left: 75rem;
+  margin-top: 1rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      background-color: transparent;
+    backdrop-filter: blur(13px);
+    border-radius: 30px;
+    text-align: center;
+
+          opacity: 0;
+  transform: translateY(40px);
+
+  animation: fadeIn linear forwards;
+  animation-timeline: view(); /* triggers on scroll */
+  animation-range: entry 0% cover 40%;
+}
+
+.robots {
+ border: 1px solid;
+ height: 500px;
+ background-image: url(robots.jpg) ;
+       background-position: center;        
+background-size: 118rem;
+}
+
+.text4{
+ border: 1px solid;
+ width: 90rem;
+ text-align: center;
+ margin-top: 13rem;
+ margin-left: 13rem ;
+ border-radius: 30px;
+    backdrop-filter: blur(13px);
+    border-radius: 30px;
+    border-style: inset;
+    border-color: #999999;
+          opacity: 0;
+  transform: translateY(40px);
+
+  animation: fadeIn linear forwards;
+  animation-timeline: view(); /* triggers on scroll */
+  animation-range: entry 0% cover 40%;
+}
+
+.ship {
+   border: 1px solid;
+ height: 500px;
+ background-image: url(ship.jpg);
+        background-position: center;        
+background-size: 118rem;
+}
+
+.text5{
+   border: 1px solid;
+ width: 40rem;
+ text-align: center;
+ margin-top: 2rem;
+ margin-left: 76rem ;
+ border-radius: 30px;
+    backdrop-filter: blur(13px);
+    border-radius: 30px;
+    border-style: inset;
+    border-color: #999999;
+    color: rgb(0, 0, 0);
+
+      opacity: 0;
+  transform: translateY(40px);
+
+  animation: fadeIn linear forwards;
+  animation-timeline: view(); /* triggers on scroll */
+  animation-range: entry 0% cover 40%;
+}
+
+footer {
+  border: 2px solid;
+  height: 7rem;
+  border-color: black;
+  background-color: black;
+  color: #575555;
+  text-align: center;
+  margin: 0;|
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+video {
+    position: absolute;
+    margin-bottom: 20px;
+        position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+/* Text content */
+.content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+.content h1{
+    font-size: 60px;
+}
+
+.content p{
+    font-size: 22px;
+}
+
+@keyframes fade-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px); scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+@keyframes autoRotateAnimation;{
+ from{
+      transform: rotate(0deg);
+ }
+ to{
+     transform: rotate(360deg);
+ }
+}
+
+@keyframes autoShowAnimation{
+    from{
+       opacity: 0;
+       transform: translateY(200px) scale(0.3); 
+    }to{
+       opacity:1;
+       transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

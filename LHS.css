@@ -1,0 +1,19 @@
+body {
+    background-image: url(LHSS.png);
+    background-position: top;       
+background-size: 120.5rem;  
+}
+
+aside {
+       position: relative;
+    display: inline-block;
+    top: 54.5rem;
+    color: antiquewhite;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 2px solid;
+    text-align: center;
+    left: 20rem;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+   
+}
